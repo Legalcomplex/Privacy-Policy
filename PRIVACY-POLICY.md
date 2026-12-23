@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Updated: 15 December 2026. This version adds frontier questions and the Frontier panel, and names Anthropic, OpenAI and Google, whose models answer them when you pick them. It also says who receives a second contract draft you ask for, and that Mistral AI helps search French law. The 2 November 2026 version added dictated notes: the text of a note you dictate is kept in your account, the audio is not. The 1 November 2026 version says that we keep the text of documents you review in a chat, and your review decisions, with that chat. The 27 October 2026 version corrected what Groq keeps of voice input: nothing, under the zero-retention setting we have switched on. The 24 October 2026 version added OpenRouter and TypeSafe, which read whether a question with documents attached asks for a review or a new draft, and Mistral AI for voice input in languages other than English. The 22 October 2026 version renamed the Chrome extension to Legalcomplex and added its company lookup. The 20 October 2026 version added shared chats. The 16 September 2026 version added the Chrome extension. The 2 July 2026 version replaced the August 2020 policy and added the AI features, our current processors, international transfers, retention periods, cookies, and your rights. The revision history is on https://github.com/Legalcomplex/Privacy-Policy/
+Updated: 23 December 2026. This version corrects three points: our own script also measures how the site is used, we keep a separate copy of questions after a chat is deleted, and Google Cloud receives your question to find related sources. The 15 December 2026 version added frontier questions and the Frontier panel, and named Anthropic, OpenAI and Google, whose models answer them when you pick them. It also said who receives a second contract draft you ask for, and that Mistral AI helps search French law. The 2 November 2026 version added dictated notes: the text of a note you dictate is kept in your account, the audio is not. The 1 November 2026 version says that we keep the text of documents you review in a chat, and your review decisions, with that chat. The 27 October 2026 version corrected what Groq keeps of voice input: nothing, under the zero-retention setting we have switched on. The 24 October 2026 version added OpenRouter and TypeSafe, which read whether a question with documents attached asks for a review or a new draft, and Mistral AI for voice input in languages other than English. The 22 October 2026 version renamed the Chrome extension to Legalcomplex and added its company lookup. The 20 October 2026 version added shared chats. The 16 September 2026 version added the Chrome extension. The 2 July 2026 version replaced the August 2020 policy and added the AI features, our current processors, international transfers, retention periods, cookies, and your rights. The revision history is on https://github.com/Legalcomplex/Privacy-Policy/
 
 ## Who we are
 Legalcomplex is the trade name of the sole proprietorship (eenmanszaak) of R.M. Blijd, registered with the Trade Register of the Dutch Chamber of Commerce under number 71150072, VAT NL002364151B52, established at Jan de Louterstraat 113, 1063 KZ Amsterdam, Netherlands. R.M. Blijd is the data controller for the processing described in this policy. The Services are offered via legalcomplex.com, legalpioneer.org and sabaio.com. Contact: raymond@legalcomplex.com.
@@ -21,7 +21,7 @@ Account and usage data:
 
 Website statistics:
 
-- Your IP address, browser, language, referring site, visit time, and what you clicked. We use only our own server logs for this. We do not run third-party analytics or advertising trackers.
+- Your IP address, browser, language, referring site, visit time, and what you clicked. We use our own server logs and our own script on this site for this. The script records the pages you open, how long you stay, how far you scroll, what you click, what you type in the legal search box, and the country you visit from. We do not run third-party analytics or advertising trackers.
 
 Chrome extension:
 
@@ -55,7 +55,7 @@ We use these processors and service providers:
 
 - Mollie B.V. (Netherlands): payments;
 - Our hosting provider (Netherlands): the server this site runs on, under a data processing agreement;
-- Google Cloud EMEA: data infrastructure;
+- Google Cloud EMEA: data infrastructure. To find related sources, we also send it your question and, when you attach a file such as a pitch deck or report, up to 3,000 characters taken from its text. This processing can take place in the USA;
 - Google LLC (USA): optional Drive/Gmail linking, only with your consent;
 - xAI Corp. (USA): AI chat responses;
 - OpenRouter, Inc. (USA): passes the words of a question with documents attached to TypeSafe; also passes frontier questions, Frontier panel requests and second contract drafts by Claude Opus to the companies below;
@@ -80,6 +80,7 @@ If you link your Google account, our use and transfer of information received fr
 
 - Account data: for the life of your account and 30 days after deletion;
 - Chat history and research findings: until you delete them or your account is deleted;
+- Questions you ask Monocle: we also keep a separate copy of the text of questions, to find and fix wrong answers, some of it with your account number. Deleting a chat or your account does not delete that copy. You can ask us to delete it;
 - Text of documents you review in a chat, and the review decisions: until you delete that chat or your account is deleted. Deleting the chat deletes them;
 - Invoices and payment records: 7 years (Dutch tax law, art. 52 AWR). This is why deleting your account does not delete invoices;
 - Server access logs: 90 days;

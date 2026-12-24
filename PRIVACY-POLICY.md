@@ -78,7 +78,7 @@ If you link your Google account, our use and transfer of information received fr
 
 ## How long we keep your data
 
-- Account data: until you delete your account. It is then removed from the site at once, and from our backups within 30 days;
+- Account data: until you delete your account. It is then removed from the site at once, and from our backups within 90 days;
 - Chat history and research findings: until you delete them or your account is deleted;
 - Questions you ask Monocle: we also keep a separate copy of the text of questions, to find and fix wrong answers, some of it with your account number. Deleting a chat or your account does not delete that copy. You can ask us to delete it;
 - Text of documents you review in a chat, and the review decisions: until you delete that chat or your account is deleted. Deleting the chat deletes them;
